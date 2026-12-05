@@ -4,7 +4,7 @@ M.S. student in Computer Science at **UC San Diego**, working in the [Autonomous
 
 I work on **end-to-end autonomous driving**, with a focus on closed-loop driving policies: how they behave once their own actions shape what they see next. I use photorealistic neural simulation built from real-world driving logs to study and improve them.
 
-🌐 [Homepage](https://hongweiruan.github.io/) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=zoVOZB0AAAAJ) · ✉️ horuan@ucsd.edu
+🌐 [Homepage](https://hongweiruan.github.io/) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=D_qO9QEAAAAJ&hl=en) · ✉️ horuan@ucsd.edu
 
 ---
 
